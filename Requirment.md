@@ -1,6 +1,5 @@
 # Requirment
-1. User can view the result after it's finished.
-2. User can specify a time period for survey or poll
-3. The question must easy to understand.
-4. User can provide their own poll.
-5. User can modifying the choice while polling.
+1. User can view the result of the poll after the poll end.
+2. User have to do the poll in the specify a time period.
+3. User can provide their own poll.
+4. User can modifying the choice while doing the poll.
