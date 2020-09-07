@@ -7,4 +7,9 @@ The web app that displays the poll and allows the visitor choose the poll questi
 3. User will select the choice for voting and while the user vote they can modify the choice, after supmit the poll, users vote will be record.
 4. The poll question are create by admin.
 5. People who can vate must be in the KU community.
+## Acceptance Criteria
+1. Application pass all the test.
+2. Poll question have to be an interesting question.
+3. Application can displays the poll question, allow to vote, and show the total vote of each question.
+
 
